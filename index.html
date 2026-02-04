@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mounjaro Pricing</title>
+
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<h1>Mounjaro Pricing Dashboard</h1>
+
+<table id="pricingTable">
+<thead>
+<tr>
+<th>Product</th>
+<th>List Price</th>
+<th>Discount Price</th>
+<th>Input Price</th>
+<th>Final Invoice</th>
+<th>Total Profit</th>
+<th>Healistic Share</th>
+<th>Pharmacy Share</th>
+<th>Pharmacy Profit</th>
+</tr>
+</thead>
+
+<tbody id="tableBody"></tbody>
+</table>
+
+<button onclick="saveData()">💾 Save</button>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
